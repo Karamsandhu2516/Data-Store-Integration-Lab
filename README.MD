@@ -79,3 +79,7 @@ Databases should never be exposed directly to the public internet. This infrastr
 * **What it does:** Stores rapid key-value application data...
 
 ![Amazon DynamoDB Table and GSI Verification](images/dynamodb-table.png)
+
+
+### 4. Here is how the application interacts with  backend resources 
+![production-ready data architecture](images/Architecture.png)
