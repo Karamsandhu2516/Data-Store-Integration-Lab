@@ -1,0 +1,12 @@
+# Local .terraform directories
+.terraform/
+**/.terraform/*
+.terraform.lock.hcl
+
+# State files
+*.tfstate
+*.tfstate.*
+
+# OS files
+*.DS_Store
+.DS_Store
